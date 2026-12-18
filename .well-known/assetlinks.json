@@ -1,1 +1,8 @@
-[]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.fasuba.altinportfoyum",
+        "sha256_cert_fingerprints": ["83:6B:EA:C5:A1:08:CC:0A:EB:A2:E8:63:A0:B6:84:8C:15:41:77:1E:81:7B:77:AC:E9:19:A0:6C:32:33:36:1E"]
+      }
+    }]
